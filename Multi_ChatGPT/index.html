@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multiplicador de dos números</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>Multiplicador de dos números</h1>
+    <p class="lead">Introduce dos números y pulsa <strong>Multiplicar</strong> o presiona Enter en cualquiera de los campos.</p>
+
+    <form id="form" onsubmit="return false;" aria-label="Formulario de multiplicación">
+      <div class="row">
+        <div class="col">
+          <label for="numA">Número A</label>
+          <input id="numA" type="number" step="any" inputmode="decimal" placeholder="Ej. 3.14" aria-describedby="helpA">
+        </div>
+        <div class="col">
+          <label for="numB">Número B</label>
+          <input id="numB" type="number" step="any" inputmode="decimal" placeholder="Ej. -2" aria-describedby="helpB">
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="multiplyBtn" class="btn-primary" type="button">Multiplicar</button>
+        <button id="clearBtn" class="btn-ghost" type="button">Limpiar</button>
+      </div>
+
+      <div id="resultBox" class="result" aria-live="polite" style="display:none;">
+        <div>
+          <div class="label">Resultado</div>
+          <div id="resultValue" class="value">0</div>
+        </div>
+        <div id="info" class="note">—</div>
+      </div>
+
+      <div id="error" class="note" style="color:#ffb4b4; display:none;">Introduce valores válidos en ambos campos.</div>
+    </form>
+
+    <footer>Hecho con ❤️ — Multiplicador simple</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
